@@ -1,0 +1,41 @@
+id,category,amount_eur,decision,reasoning
+1,meal,22.00,REJECTED,"Rejected because the document contains only alcohol, which is not reimbursed."
+2,software,480.00,MANUAL_REVIEW,"Reviewer should check: 480.00 EUR for equipment, software or services is over 200 EUR."
+3,accommodation,110.00,APPROVED,Approved: accommodation expense of 110.00 EUR from Hotel Centar Lux is within policy and matches the claim.
+4,meal,60.00,APPROVED,Approved: meal expense of 60.00 EUR from Terasa Restaurant is within policy and matches the claim.
+5,services,150.00,APPROVED,Approved: services expense of 150.00 EUR from Sunce Hotel is within policy and matches the claim.
+6,meal,25.00,APPROVED,Approved: meal expense of 25.00 EUR from Mala Kuhinja Bistro is within policy and matches the claim.
+7,software,80.00,APPROVED,Approved: software expense of 80.00 EUR from Travel Tech d.o.o. is within policy and matches the claim.
+8,meal,18.00,MANUAL_REVIEW,Reviewer should check: the same document is also submitted in claim 23.
+9,meal,95.00,REJECTED,Rejected because 95.00 EUR is over the 80 EUR limit for a meal with client Delta Ltd.
+10,equipment,90.00,REJECTED,"Rejected because the document contains only personal items, which is not reimbursed; the claim has no clear business purpose."
+11,services,60.00,REJECTED,Rejected because the claim has no clear business purpose.
+12,equipment,200.00,APPROVED,Approved: equipment expense of 200.00 EUR from Office Market d.o.o. is within policy and matches the claim.
+13,transport,10.00,MANUAL_REVIEW,Reviewer should check: the claimed 30.00 EUR differs from the document total of 10.00 EUR.
+14,software,49.00,APPROVED,Approved: software expense of 49.00 EUR from DesignKit Studio OÜ is within policy and matches the claim.
+15,equipment,-20.00,MANUAL_REVIEW,Reviewer should check: this is a credit note of -20.00 EUR.
+16,accommodation,115.00,APPROVED,Approved: accommodation expense of 115.00 EUR from Hotel Alpenblick is within policy and matches the claim.
+17,accommodation,140.00,APPROVED,Approved: accommodation expense of 140.00 EUR from Hotel Centar Lux is within policy and matches the claim.
+18,equipment,450.00,MANUAL_REVIEW,"Reviewer should check: 450.00 EUR for equipment, software or services is over 200 EUR."
+19,meal,24.80,APPROVED,Approved: meal expense of 24.80 EUR from The Brew Café is within policy and matches the claim.
+20,transport,14.00,APPROVED,Approved: transport expense of 14.00 EUR from Taxi Brzi d.o.o. is within policy and matches the claim.
+21,services,40.00,MANUAL_REVIEW,Reviewer should check: the same document is also submitted in claim 25.
+22,accommodation,300.00,REJECTED,Rejected because 150.00 EUR per night is over the 120 EUR limit.
+23,meal,18.00,MANUAL_REVIEW,Reviewer should check: the same document is also submitted in claim 8.
+24,transport,9.00,APPROVED,Approved: transport expense of 9.00 EUR from Airport Express Bus Kft. is within policy and matches the claim.
+25,services,40.00,MANUAL_REVIEW,Reviewer should check: the same document is also submitted in claim 21.
+26,services,150.00,APPROVED,Approved: services expense of 150.00 EUR from EduPoint d.o.o. is within policy and matches the claim.
+27,services,100.00,APPROVED,Approved: services expense of 100.00 EUR from Rec Translation Agency is within policy and matches the claim.
+28,meal,40.00,REJECTED,Rejected because 40.00 EUR is over the 30 EUR limit for a meal without a named client.
+29,other,45.00,REJECTED,Rejected because the claim has no clear business purpose.
+30,equipment,530.00,MANUAL_REVIEW,"Reviewer should check: 530.00 EUR for equipment, software or services is over 200 EUR."
+31,services,35.00,APPROVED,Approved: services expense of 35.00 EUR from Coworking Hub Ljubljana d.o.o. is within policy and matches the claim.
+32,transport,12.00,APPROVED,Approved: transport expense of 12.00 EUR from AutoLinija Sever d.o.o. is within policy and matches the claim.
+33,transport,12.00,MANUAL_REVIEW,"Reviewer should check: the taxi ride was on Saturday at 03:10, so confirm it was for business."
+34,equipment,150.00,APPROVED,Approved: equipment expense of 150.00 EUR from TechShop d.o.o. is within policy and matches the claim.
+35,software,-12.00,MANUAL_REVIEW,Reviewer should check: this is a credit note of -12.00 EUR.
+36,services,120.00,APPROVED,Approved: services expense of 120.00 EUR from Voznja Car Dealership Ltd is within policy and matches the claim.
+37,transport,59.90,APPROVED,Approved: transport expense of 59.90 EUR from RailConnect GmbH is within policy and matches the claim.
+38,software,12.00,APPROVED,Approved: software expense of 12.00 EUR from CloudNote Ltd is within policy and matches the claim.
+39,transport,30.00,APPROVED,Approved: transport expense of 30.00 EUR from GSP Linija d.o.o. is within policy and matches the claim.
+40,meal,6.00,APPROVED,Approved: meal expense of 6.00 EUR from Zlatni Klas Bakery is within policy and matches the claim.
